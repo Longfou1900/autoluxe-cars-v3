@@ -37,7 +37,7 @@ export default function Hero() {
       <div className="hero-copy">
         <p className="eyebrow">Company cars · 2027 collection Khmer</p>
         <h1>
-          Arrive <span className="gradient-text">Unforgettably 2030.</span>
+          Arrive <span className="gradient-text">Unforgettably 2027.</span>
         </h1>
         <p className="lead">
           Hand-picked premium company cars with full service history, fleet pricing and
