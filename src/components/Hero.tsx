@@ -35,7 +35,7 @@ export default function Hero() {
       </div>
 
       <div className="hero-copy">
-        <p className="eyebrow">Company cars · 2027 collection Khmer</p>
+        <p className="eyebrow">Company cars · 2030 collection Khmer</p>
         <h1>
           Arrive <span className="gradient-text">Unforgettably 2027.</span>
         </h1>
